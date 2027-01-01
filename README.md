@@ -108,13 +108,13 @@ A cash on delivery shop for Algeria that I built alone. AI drafts listings, answ
 The Flutter app of a travel platform, built during my internship at Data Intuition, with hotels, memberships, gifts and online payments.  
 *Flutter, BLoC, Supabase, Tap Payments*
 
-### 📡 [Radio Signal Classification](https://github.com/mohameddddt/amc-wireless-communication)
-Deep learning that recognizes 11 types of radio modulation. Our best model reaches 63.5% across all noise levels, against 54.4% for the baseline, and 93.4% on clear signals.  
-*PyTorch, CNN, LSTM, Transformer*
+### 📊 [FPL Predictor](https://github.com/LouaiSf/Fantasy-premier-league-points-prediction)
+Predicts player points from ten seasons of data. Its teams beat a five match average in 29 of 33 gameweeks.  
+*Python, LightGBM*
 
-### 🤝 GoGet
-A platform for short paid missions in Oran, connecting workers with verified companies. I work mainly on the Flutter app, built with a team.  
-*Flutter, BLoC, Laravel, Next.js, Firebase*
+### 🧍 [SomaTrack](https://github.com/mohameddddt/SomaTrack-Predicting-Study-Related-Physical-Ailments)
+Estimates the risk of study related pain from a description of your habits.  
+*FastAPI, React*
 
 ### 🔒 [Federated Face Recognition](https://github.com/akrambel2115/Privacy-Preserving-Face-Recognition-using-Federated-Learning)
 Face recognition models trained across client devices using federated learning. No raw image ever leaves the device.  
@@ -127,11 +127,10 @@ Medical appointments with video consultations.
 ### 📂 More projects
 * **[Speech Emotion Recognition](https://emotion-speach-recognition.netlify.app):** recognizes six emotions from voice, with 77.9% accuracy on speakers it never heard.
 * **[AI File Renamer](https://github.com/LouaiSf/AI-File-Renamer):** a Windows app that renames files from their content, with a local or cloud model and full undo.
-* **[FPL Predictor](https://github.com/LouaiSf/Fantasy-premier-league-points-prediction):** predicts player points from ten seasons of data. Its teams beat a five match average in 29 of 33 gameweeks.
-* **[SomaTrack](https://github.com/mohameddddt/SomaTrack-Predicting-Study-Related-Physical-Ailments):** estimates the risk of study related pain from a description of your habits.
+* **GoGet:** a platform for short paid missions in Oran, connecting workers with verified companies. I work mainly on the Flutter app, built with a team.
+* **[Radio Signal Classification](https://github.com/mohameddddt/amc-wireless-communication):** deep learning that recognizes 11 types of radio modulation. Our best model reaches 63.5% across all noise levels, against 54.4% for the baseline, and 93.4% on clear signals.
 * **[Job Matcher AI](https://github.com/HassaneAitAhmed/Job-Matching-AI-Platform):** matches candidates and jobs using A*, Genetic Algorithms, and Constraint Satisfaction.
 * **PC Controller:** turns a phone into a trackpad and keyboard for a Windows PC over WiFi.
-* **BookIT:** a platform to rent and reserve homes and cars.
 
 ---
 
