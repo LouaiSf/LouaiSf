@@ -92,17 +92,17 @@ A fine tuned Qwen 3.5 9B that reads French radiology reports and extracts every 
 Fault detection for a cement plant elevator, built during my internship at Holcim. It follows each steel bucket on live cameras and raises an alert only when the evidence holds.  
 *Go, Python, gRPC, ONNX, OpenCV, Docker*
 
-### 🤝 GoGet
-A platform for short paid missions in Oran, connecting workers with verified companies. I work mainly on the Flutter app, built with a team.  
-*Flutter, BLoC, Laravel, Next.js, Firebase*
-
-### 🛒 AI Ecommerce Platform
-A cash on delivery shop for Algeria that I built alone. AI drafts listings, answers chats and captures orders, and the operator chooses how much it does by itself.  
-*NestJS, Next.js, PostgreSQL, Redis, Docker*
+### ⚽ [FootLink](https://footlink-ochre.vercel.app/)
+Flutter based mobile platform enabling match organization and skill based player discovery.  
+*Flutter, Firebase*
 
 ### 🛣️ StreetWatch
 Citizens report road damage from a Flutter app that classifies the photo on the device. Everyone can follow the reports on a public map, and administrators manage the repairs.  
 *Flutter, CNN, FastAPI, PostgreSQL, React*
+
+### 🛒 AI Ecommerce Platform
+A cash on delivery shop for Algeria that I built alone. AI drafts listings, answers chats and captures orders, and the operator chooses how much it does by itself.  
+*NestJS, Next.js, PostgreSQL, Redis, Docker*
 
 ### ✈️ VOYA
 The Flutter app of a travel platform, built during my internship at Data Intuition, with hotels, memberships, gifts and online payments.  
@@ -112,20 +112,26 @@ The Flutter app of a travel platform, built during my internship at Data Intuiti
 Deep learning that recognizes 11 types of radio modulation. Our best model reaches 63.5% across all noise levels, against 54.4% for the baseline, and 93.4% on clear signals.  
 *PyTorch, CNN, LSTM, Transformer*
 
+### 🤝 GoGet
+A platform for short paid missions in Oran, connecting workers with verified companies. I work mainly on the Flutter app, built with a team.  
+*Flutter, BLoC, Laravel, Next.js, Firebase*
+
 ### 🔒 [Federated Face Recognition](https://github.com/akrambel2115/Privacy-Preserving-Face-Recognition-using-Federated-Learning)
 Face recognition models trained across client devices using federated learning. No raw image ever leaves the device.  
 *PyTorch, Federated Learning, Computer Vision*
 
+### 🩺 [MediConnect](https://medi-connect-amber.vercel.app/home)
+Medical appointments with video consultations.  
+*Next.js, Supabase, Prisma, Twilio*
+
 ### 📂 More projects
-* **[FPL Predictor](https://github.com/LouaiSf/Fantasy-premier-league-points-prediction):** predicts player points from ten seasons of data. Its teams beat a five match average in 29 of 33 gameweeks.
-* **[AI File Renamer](https://github.com/LouaiSf/AI-File-Renamer):** a Windows app that renames files from their content, with a local or cloud model and full undo.
 * **[Speech Emotion Recognition](https://emotion-speach-recognition.netlify.app):** recognizes six emotions from voice, with 77.9% accuracy on speakers it never heard.
+* **[AI File Renamer](https://github.com/LouaiSf/AI-File-Renamer):** a Windows app that renames files from their content, with a local or cloud model and full undo.
+* **[FPL Predictor](https://github.com/LouaiSf/Fantasy-premier-league-points-prediction):** predicts player points from ten seasons of data. Its teams beat a five match average in 29 of 33 gameweeks.
 * **[SomaTrack](https://github.com/mohameddddt/SomaTrack-Predicting-Study-Related-Physical-Ailments):** estimates the risk of study related pain from a description of your habits.
+* **[Job Matcher AI](https://github.com/HassaneAitAhmed/Job-Matching-AI-Platform):** matches candidates and jobs using A*, Genetic Algorithms, and Constraint Satisfaction.
 * **PC Controller:** turns a phone into a trackpad and keyboard for a Windows PC over WiFi.
 * **BookIT:** a platform to rent and reserve homes and cars.
-* **[MediConnect](https://medi-connect-amber.vercel.app/home):** medical appointments with video consultations.
-* **[FootLink](https://footlink-ochre.vercel.app/):** match organization and skill based player discovery for amateur football.
-* **[Job Matcher AI](https://github.com/HassaneAitAhmed/Job-Matching-AI-Platform):** matches candidates and jobs using A*, Genetic Algorithms, and Constraint Satisfaction.
 
 ---
 
