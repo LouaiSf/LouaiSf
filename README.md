@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Louai Soufi
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2800&pause=2000&color=0e75b6&center=true&vCenter=true&width=940&lines=Third-Year+Artificial+Intelligence+Student;Future+AI+Engineer;Full-Stack+Developer;ML+Systems+Builder)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2800&pause=2000&color=0e75b6&center=true&vCenter=true&width=940&lines=Fourth+Year+Artificial+Intelligence+Student;Future+AI+Engineer;Full-Stack+Developer;ML+Systems+Builder)](https://git.io/typing-svg)
 
 [![Profile views](https://komarev.com/ghpvc/?username=LouaiS&label=Profile%20views&color=0e75b6&style=for-the-badge)](https://github.com/LouaiSf)
 [![Location](https://img.shields.io/badge/Location-Algiers%2C%20Algeria-27ae60?style=for-the-badge&logo=google-maps&logoColor=white)](#)
@@ -57,7 +57,20 @@ I enjoy:
 
 ---
 
+## 🏆 Datathon Wins
+
+**1st Place, EXAI National AI Datathon** (Dec 2026): hosted by Sonatrach and the Algerian Petroleum Institute (IAP), first on both the public and private leaderboards across seven AI challenges.  
+**1st Place, SynapsON RadarML Datathon** (Oct 2026): radar signal classification with machine learning.  
+**1st Place, Odyssea Datathon** (Oct 2026): first in all three challenges, on both the public and private leaderboards.
+
+---
+
 ## 🚀 Featured Projects
+
+### 🩻 Radiolo-Json: LLM for French Radiology Reports
+A fine tuned Qwen 3.5 9B that reads French radiology reports and extracts every finding, linked to RadLex and ICD 10 codes, with a web app where doctors validate each record.
+
+---
 
 ### ⚽ Fantasy Premier League Points Prediction System
 Machine learning system predicting player FPL performance using historical match data, team context, and performance metrics.  
