@@ -2,7 +2,7 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2800&pause=2000&color=0e75b6&center=true&vCenter=true&width=940&lines=Fourth+Year+Artificial+Intelligence+Student;Future+AI+Engineer;Full+Stack+Developer;ML+Systems+Builder)](https://git.io/typing-svg)
 
-[![Profile views](https://komarev.com/ghpvc/?username=LouaiS&label=Profile%20views&color=0e75b6&style=for-the-badge)](https://github.com/LouaiSf)
+[![Profile views](https://komarev.com/ghpvc/?username=LouaiSf&label=Profile%20views&color=0e75b6&style=for-the-badge)](https://github.com/LouaiSf)
 [![Location](https://img.shields.io/badge/Location-Algiers%2C%20Algeria-27ae60?style=for-the-badge&logo=google-maps&logoColor=white)](#)
 
 ---
